@@ -2,3 +2,7 @@
 READY_APK/qrотладка.py
 py.py
 audio_processor.py
+.vscode/
+__pycache__/
+*.pyc
+venv/
